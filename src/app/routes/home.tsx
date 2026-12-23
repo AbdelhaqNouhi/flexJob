@@ -1,4 +1,4 @@
-
+import { Button } from "@/components/ui/button";
 
 export default function Home() {
     return (
@@ -22,10 +22,22 @@ export default function Home() {
                         Our semantic design tokens are working.
                     </p>
 
-                    <button className="mt-5 rounded-md bg-primary px-5 py-2.5 text-primary-foreground">
+                    <Button className="mt-5">
                         Get Started
-                    </button>
+                    </Button>
                 </div>
+
+                <Button variant="outline">
+                    Cancel
+                </Button>
+
+                <Button variant="destructive">
+                    Delete
+                </Button>
+
+                <Button size="lg">
+                    Create Account
+                </Button>
 
             </div>
         </main>
