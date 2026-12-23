@@ -16,5 +16,4 @@ export default [
     route("dashboard", "routes/dashboard.tsx"),
     route("profile", "routes/profile.tsx"),
 
-    route("profile", "./routes/profile.tsx"),
 ] satisfies RouteConfig;

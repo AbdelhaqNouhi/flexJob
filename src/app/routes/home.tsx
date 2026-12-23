@@ -1,5 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 
 export default function Home() {
     return (
@@ -28,11 +30,33 @@ export default function Home() {
                     </Button>
                 </div>
 
-                <Input placeholder="Enter your email" />
+                <div className="space-y-8">
+                    <Label htmlFor="email">Email address</Label>
 
-                <Input type="email" placeholder="Email address" />
+                    <Input
+                        id="email"
+                        type="email"
+                        placeholder="name@example.com"
+                    />
+                </div>
 
-                <Input type="password" placeholder="Password" />
+                <Card>
+                    <CardHeader>
+                        <CardTitle>Find your next job</CardTitle>
+
+                        <CardDescription>
+                            Explore opportunities that match your skills.
+                        </CardDescription>
+                    </CardHeader>
+
+                    <CardContent>
+                        <p>Discover available opportunities.</p>
+                    </CardContent>
+
+                    <CardFooter>
+                        <Button>Explore Jobs</Button>
+                    </CardFooter>
+                </Card>
             </div>
         </main>
     );
