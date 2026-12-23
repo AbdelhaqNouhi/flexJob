@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 
 export default function Home() {
     return (
@@ -27,18 +28,11 @@ export default function Home() {
                     </Button>
                 </div>
 
-                <Button variant="outline">
-                    Cancel
-                </Button>
+                <Input placeholder="Enter your email" />
 
-                <Button variant="destructive">
-                    Delete
-                </Button>
+                <Input type="email" placeholder="Email address" />
 
-                <Button size="lg">
-                    Create Account
-                </Button>
-
+                <Input type="password" placeholder="Password" />
             </div>
         </main>
     );

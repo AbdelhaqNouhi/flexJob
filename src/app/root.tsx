@@ -12,7 +12,7 @@ import { AppProviders } from "@/app/provider";
 
 export function Layout({ children }: { children: React.ReactNode }) {
     return (
-        <html lang="en" className="dark">
+        <html lang="en" className="">
             <head>
                 <meta charSet="utf-8" />
                 <meta
